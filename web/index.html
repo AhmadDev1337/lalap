@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="lalap">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>lalap</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyCW_LkwaPPa6w1KRcVtg0jgAuFnZV7ADYQ",
+      authDomain: "jimly-es-1337.firebaseapp.com",
+      projectId: "jimly-es-1337",
+      storageBucket: "jimly-es-1337.appspot.com",
+      messagingSenderId: "230272862213",
+      appId: "1:230272862213:web:ee6db6f6520163f1a2746c"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <!-- Flutter app -->
+  <script src="flutter_bootstrap.js" async></script>
+
+</body>
+</html>
